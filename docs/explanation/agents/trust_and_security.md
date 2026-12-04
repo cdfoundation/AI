@@ -410,6 +410,8 @@ Each layer catches what the others miss.
 - [AI Glossary: Jailbreaking](../../reference/ai_glossary.md#jailbreaking)
 - [AI Glossary: Human-in-the-Loop](../../reference/ai_glossary.md#human-in-the-loop-hitl)
 - [AI Glossary: Provenance Attestation](../../reference/ai_glossary.md#provenance-attestation)
+- [AI Glossary: System Prompt](../../reference/ai_glossary.md#system-prompt)
+- [AI Glossary: Model Supply Chain](../../reference/ai_glossary.md#model-supply-chain)
 
 ## Links
 

@@ -6,9 +6,10 @@
 | **category** | technology                  |
 | **tags**     | llm, ci-cd, ai              |
 
-LLMs can help with code reviews, test generation, troubleshooting, and other
-software delivery tasks. Understanding how they work helps teams use them
-effectively without assuming they behave like traditional software.
+[LLMs](../../reference/ai_glossary.md#llm-large-language-model) can help with
+code reviews, test generation, troubleshooting, and other software delivery
+tasks. Understanding how they work helps teams use them effectively without
+assuming they behave like traditional software.
 
 ## Frequently asked questions
 
@@ -29,10 +30,11 @@ identical outputs in every environment.
 ### When should I use prompting, RAG, or fine-tuning?
 
 - **Prompting:** Use instructions and examples to guide the model's response.
-- **RAG:** Give the model relevant information from external sources, such as
-  internal documentation.
-- **Fine-tuning:** Train the model further when you need more consistent
-  behavior for a specific task.
+- **[RAG](../../reference/ai_glossary.md#rag-retrieval-augmented-generation):**
+  Give the model relevant information from external sources, such as internal
+  documentation.
+- **[Fine-tuning](../../reference/ai_glossary.md#fine-tuning):** Train the model
+  further when you need more consistent behavior for a specific task.
 
 Start with prompting, consider RAG when the model needs additional knowledge,
 and evaluate fine-tuning when the other approaches do not meet your
@@ -40,10 +42,11 @@ requirements.
 
 ### What does a context window limit mean?
 
-A context window limits how much information a model can process in one request.
-This includes instructions, conversation history, retrieved documents, and other
-inputs, along with any output tokens the model must accommodate. Large inputs
-can consume the available space and make important details harder to surface.
+A [context window](../../reference/ai_glossary.md#context-window) limits how
+much information a model can process in one request. This includes instructions,
+conversation history, retrieved documents, and other inputs, along with any
+output tokens the model must accommodate. Large inputs can consume the available
+space and make important details harder to surface.
 
 ### How should I version an LLM?
 

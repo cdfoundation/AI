@@ -14,12 +14,17 @@ systems with autonomous tool choice, while others use it more broadly. Anthropic
 distinguishes between "workflows" (structured, predictable sequences) and
 "agents" (systems that make autonomous decisions about tool usage).
 
+See [Agents Overview](../explanation/agents/overview.md) and
+[AI Agents FAQ](../explanation/faq/agents.md).
+
 ### Agent Harness
 
 The collection of tools, capabilities, and environment that an agent can access.
 This includes whether the agent can spawn sub-agents, write/execute code, access
 file systems, use search tools, call APIs, etc. The harness significantly
 affects what an agent can accomplish.
+
+See [Agent Harness Architecture](../explanation/agents/agent_harness.md).
 
 ### Agent Skills / Skills
 
@@ -53,11 +58,17 @@ AI agents that run without real-time human supervision, typically on schedules
 include agents that work through GitHub issues, run code quality checks, or
 handle routine maintenance tasks while you focus on other work.
 
+See
+[Synchronous vs Asynchronous Execution](../explanation/agents/pipeline_patterns.md#synchronous-vs-asynchronous-execution).
+
 ### Autonomous AI Coding
 
 The progression beyond collaborative coding where AI agents work independently
 on tasks with human review rather than real-time collaboration. Involves async
 agents, automated workflows, and pull request-based collaboration patterns.
+
+See
+[Agentic AI in the Software Development Lifecycle](../explanation/agentic_sdlc.md).
 
 ### Foundation Model / Base Model
 
@@ -65,6 +76,9 @@ A large model trained on broad, general-purpose data that serves as the starting
 point for downstream use. Foundation models can be used directly via prompting
 or adapted through fine-tuning for specific tasks or domains. Examples include
 general-purpose LLMs (Claude, GPT, Gemini) and multimodal models.
+
+See
+[Base Models and Fine-tuning](../explanation/llm/fine_tuning.md#base-models).
 
 ### Guardrails
 
@@ -89,6 +103,9 @@ in an automated or agentic workflow. HITL gates are used where the consequences
 of an incorrect automated decision are significant—such as model promotion,
 deployment to production, or irreversible pipeline actions.
 
+See
+[Human-in-the-Loop Gates](../explanation/agents/pipeline_patterns.md#human-in-the-loop-gates).
+
 ### LLM (Large Language Model)
 
 A neural network model trained on large volumes of text to predict and generate
@@ -97,6 +114,9 @@ language interfaces. They are characterized by having billions of parameters and
 the ability to follow instructions, answer questions, generate code, and reason
 across a wide range of tasks.
 
+See [LLM Overview](../explanation/llm/overview.md) and
+[Large Language Models FAQ](../explanation/faq/llm.md).
+
 ### System Prompt
 
 Instructions provided to a model at the start of a session, before any user
@@ -104,6 +124,10 @@ input, that define its persona, constraints, capabilities, and behavior. System
 prompts are a primary mechanism for customizing model behavior in applications
 and agents. They form a trust boundary and should be treated as a security
 surface—prompt injection attacks target system prompt override.
+
+See
+[The Trust Model](../explanation/agents/trust_and_security.md#the-trust-model)
+and [AI Security FAQ](../explanation/faq/security.md).
 
 ## Context & Engineering
 
@@ -123,11 +147,16 @@ accuracy drops on tasks requiring precise attention as context length scales
 into the tens or hundreds of thousands of tokens. This makes simply "stuffing"
 large context windows impractical for production systems.
 
+See [Context Pollution](../explanation/llm/context_pollution.md) and
+[Context Window](../explanation/llm/context_window.md).
+
 ### Context Window
 
 The amount of text (measured in tokens) that an AI model can "see" and process
 at once. Includes the system prompt, conversation history, retrieved documents,
 tool outputs, and any other information provided to the model.
+
+See [Context Window](../explanation/llm/context_window.md).
 
 ### Golden Data Set / Eval Set
 
@@ -135,6 +164,9 @@ A curated collection of inputs (and ideally expected outputs) used to
 consistently evaluate AI system performance over time. Essential for measuring
 the impact of changes to prompts, context, models, or tools. Can be expanded as
 new edge cases are discovered.
+
+See
+[The Evaluation Dataset](../explanation/llm/evaluation.md#the-evaluation-dataset).
 
 ### Harness Engineering
 
@@ -159,11 +191,15 @@ informal "vibe checks" (human reviewing outputs) to formal automated scoring.
 The rigor should match the consequences of failure—low stakes warrant simple
 evals, high stakes demand comprehensive evaluation.
 
+See [LLM Evaluation](../explanation/llm/evaluation.md).
+
 ### LLM as Judge
 
 Using a language model to evaluate the outputs of another language model. Useful
 but not a complete solution—provides scalable evaluation but has its own biases
 and limitations.
+
+See [LLM-as-Judge](../explanation/llm/evaluation.md#llm-as-judge).
 
 ### Minimum Viable Evals (MVE)
 
@@ -207,6 +243,9 @@ documents. Contrasts with relying solely on the model's training data.
 Retrieval-Augmented Generation reduces hallucinations and allows models to
 access up-to-date or proprietary information without retraining.
 
+See
+[Retrieval-Augmented Generation](../explanation/llm/fine_tuning.md#retrieval-augmented-generation-rag).
+
 ### Vector Database / Vector Store
 
 A database optimized for storing embeddings and performing similarity search.
@@ -231,6 +270,8 @@ expensive and complex to maintain. Common use cases include cost and latency
 reduction at scale, strict data residency or regulatory requirements that
 prevent use of third-party API providers, and performance on highly specialized
 domains not well represented in the base model's training data.
+
+See [Fine-tuning](../explanation/llm/fine_tuning.md#fine-tuning).
 
 ### Inner Loop vs Outer Loop
 
@@ -264,11 +305,16 @@ Specialized agents spawned by a primary agent to handle specific subtasks. Helps
 manage context rot by giving each sub-agent focused context for its particular
 job rather than stuffing everything into one massive context window.
 
+See [Multi-Agent Coordination](../explanation/agents/multi_agent.md).
+
 ### Tool Use / Tool Calling
 
 The ability of an AI agent to call external functions or APIs to accomplish
 tasks beyond text generation. Tools might include search, code execution, file
 operations, API calls, database queries, etc.
+
+See
+[Tooling and Capabilities](../explanation/agents/agent_harness.md#tooling-and-capabilities).
 
 ## Workflow Patterns
 
@@ -291,6 +337,9 @@ A structured, predictable sequence of steps to accomplish a task. More
 deterministic than agents. Anthropic's distinction: workflows have predefined
 paths, agents make autonomous decisions about how to proceed.
 
+See [Agents Overview](../explanation/agents/overview.md) and
+[AI Agents FAQ](../explanation/faq/agents.md).
+
 ## MLOps and Continuous Training
 
 ### Concept Drift
@@ -309,12 +358,17 @@ pipelines treat model training as a recurring, automated stage in the delivery
 pipeline rather than a one-time event. Essential for maintaining model accuracy
 as production data evolves over time.
 
+See [MLOps and Model Delivery FAQ](../explanation/faq/mlops.md).
+
 ### Data Drift
 
 A change in the statistical distribution of production input data compared with
 the data the model was trained on. Data drift can occur without any drop in
 accuracy, so it is monitored as an early-warning signal that can trigger
 retraining or model review in a CT pipeline.
+
+See
+[MLOps and Model Delivery FAQ](../explanation/faq/mlops.md#what-is-data-drift).
 
 ### Evaluation Gate
 
@@ -323,6 +377,11 @@ promoted to the next environment. Evaluation gates run a defined set of metrics
 against a held-out evaluation dataset and block promotion if thresholds are not
 met. They are the ML equivalent of CI test gates in a software delivery
 pipeline.
+
+See
+[Evaluation in a CI/CD Pipeline](../explanation/llm/evaluation.md#evaluation-in-a-cicd-pipeline)
+and
+[MLOps and Model Delivery FAQ](../explanation/faq/mlops.md#what-is-an-evaluation-gate).
 
 ### Experiment Tracking
 
@@ -363,12 +422,17 @@ drift, where the relationship between inputs and correct outputs changes. Model
 drift is measured against evaluation metrics and is a signal to retrain or
 review the model in a CT pipeline.
 
+See
+[MLOps and Model Delivery FAQ](../explanation/faq/mlops.md#what-is-model-drift).
+
 ### Model Promotion
 
 The process of moving a trained and validated model artifact from one
 environment to the next (e.g., development to staging to production). Model
 promotion is gated by evaluation gates and approval workflows, directly
 analogous to release promotion in a software CI/CD pipeline.
+
+See [MLOps and Model Delivery FAQ](../explanation/faq/mlops.md).
 
 ### Model Registry
 
@@ -377,6 +441,9 @@ registry tracks model versions, associated metadata (training run, dataset
 version, evaluation results), lifecycle stage (staging, production, archived),
 and lineage. Examples include MLflow Model Registry, Hugging Face Hub, and
 cloud-provider-native registries.
+
+See
+[MLOps and Model Delivery FAQ](../explanation/faq/mlops.md#what-does-a-model-registry-do).
 
 ## Inference Serving
 
@@ -388,6 +455,8 @@ Canary deployments allow validation of a new model's behavior under real
 production conditions before full rollout, limiting the blast radius of any
 regression.
 
+See [Deployment Patterns](../explanation/llm/inference.md#deployment-patterns).
+
 ### Inference Server
 
 Software that loads a trained model and serves it as an API, handling request
@@ -395,6 +464,8 @@ batching, hardware acceleration, and concurrent requests. Common LLM inference
 servers include vLLM, NVIDIA Triton Inference Server, ONNX Runtime Server, and
 llama.cpp. The inference server is the primary deployment unit for models in
 production and the main integration point with CD pipelines.
+
+See [Inference Servers](../explanation/llm/inference.md#inference-servers).
 
 ### Latency SLO (Service Level Objective)
 
@@ -420,12 +491,16 @@ inference throughput, at the cost of some accuracy. Quantization is one of the
 most common techniques for deploying large models on constrained hardware or
 reducing inference serving costs at scale.
 
+See [Quantization](../explanation/llm/inference.md#quantization).
+
 ### Shadow Deployment
 
 A deployment strategy where a new model version receives copies of live
 production traffic and generates responses, but those responses are not served
 to users. Shadow deployment allows side-by-side comparison of the new model's
 outputs against the current model without any user-facing risk.
+
+See [Deployment Patterns](../explanation/llm/inference.md#deployment-patterns).
 
 ## Models & Infrastructure
 
@@ -437,6 +512,8 @@ occurring pairs of characters or subword units into single tokens based on
 training corpus statistics. This allows the model to handle any text string
 (including typos, code, and rare words) while keeping its vocabulary size
 manageable.
+
+See [Byte Pair Encoding](../explanation/llm/tokens.md#byte-pair-encoding).
 
 ### Chain of Thought (CoT)
 
@@ -472,6 +549,9 @@ magnitude and GPU memory by several times compared to full fine-tuning, with no
 added inference latency once merged. PEFT is the umbrella term; LoRA is the most
 widely adopted method.
 
+See
+[Parameter-Efficient Fine-tuning](../explanation/llm/fine_tuning.md#parameter-efficient-fine-tuning-peft-lora-and-qlora).
+
 ### Model Routing
 
 Automatically selecting which model to use for different tasks based on
@@ -486,6 +566,8 @@ English. This occurs because tokenizers are typically trained on English-heavy
 datasets, meaning non-English text doesn't compress as efficiently during Byte
 Pair Encoding. This leads to higher API costs and reduced effective context
 windows.
+
+See [Tokens](../explanation/llm/tokens.md).
 
 ### Serverless Infrastructure
 
@@ -507,6 +589,8 @@ read text or characters; they process sequences of integer IDs representing
 tokens. A token can be a whole word, a subword, or a single character. As a
 general rule for English, one token is roughly four characters or three-quarters
 of a word.
+
+See [Tokens](../explanation/llm/tokens.md).
 
 ## Security & Compliance
 
@@ -532,6 +616,8 @@ Techniques to make AI systems bypass their safety guidelines or intended
 constraints. A security concern when using system prompts to enforce data access
 controls.
 
+See [Agent Trust and Security](../explanation/agents/trust_and_security.md).
+
 ### Model Supply Chain
 
 The full set of upstream dependencies that contribute to a trained model
@@ -539,6 +625,10 @@ artifact: base model weights, training datasets, data processing pipelines,
 training code, and infrastructure. Securing the model supply chain—analogous to
 software supply chain security—involves provenance tracking, artifact signing,
 and integrity verification at each stage of the pipeline.
+
+See
+[Harness Supply Chain](../explanation/agents/trust_and_security.md#harness-supply-chain)
+for the related agent harness supply chain.
 
 ### Prompt Injection
 
@@ -548,6 +638,10 @@ actions. Prompt injection is a primary security concern for agentic systems that
 process untrusted external content such as web pages, user-uploaded documents,
 or tool outputs. Defenses include input sanitization, privilege separation, and
 output validation.
+
+See
+[Prompt Injection](../explanation/agents/trust_and_security.md#prompt-injection)
+and [AI Security FAQ](../explanation/faq/security.md).
 
 ### Provenance Attestation
 
@@ -564,6 +658,8 @@ AI system, extending the software SBOM concept to include training datasets,
 base model weights, and fine-tuning data. AI SBOMs support supply chain
 transparency, license compliance, and vulnerability tracking for model artifacts
 in a delivery pipeline.
+
+See [AI Security FAQ](../explanation/faq/security.md#what-is-an-ai-sbom).
 
 ## Productivity Concepts
 
@@ -598,6 +694,8 @@ review results later.
 Trying to solve problems by putting as much information as possible into the
 context window. Leads to context rot, higher costs, slower responses, and often
 worse results than carefully curated context.
+
+See [Context Pollution](../explanation/llm/context_pollution.md).
 
 ### Vibing
 
