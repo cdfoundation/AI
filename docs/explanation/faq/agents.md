@@ -14,10 +14,11 @@ and handle tasks that require more than a fixed sequence of steps.
 
 ### What's the difference between a workflow and an agent?
 
-A workflow follows a predefined sequence of steps. An agent can decide what to
-do next based on its goal and the information it receives. Many systems combine
-both: workflows provide structure, while agents handle decisions that require
-flexibility.
+A [workflow](../../reference/ai_glossary.md#workflow-vs-agent) follows a
+predefined sequence of steps. An [agent](../../reference/ai_glossary.md#agent)
+can decide what to do next based on its goal and the information it receives.
+Many systems combine both: workflows provide structure, while agents handle
+decisions that require flexibility.
 
 ### When should I use an agent instead of a pipeline step?
 
@@ -28,10 +29,10 @@ most useful when that flexibility makes a real difference.
 
 ### What is an agent harness, and why does it matter?
 
-A harness connects the model to the tools and systems it needs to do its work.
-It also manages execution, permissions, and limits. Without this layer, a model
-can generate a response but cannot safely manage a complete tool-using workflow
-on its own.
+An [agent harness](../../reference/ai_glossary.md#agent-harness) connects the
+model to the tools and systems it needs to do its work. It also manages
+execution, permissions, and limits. Without this layer, a model can generate a
+response but cannot safely manage a complete tool-using workflow on its own.
 
 ### How should I think about agent security?
 

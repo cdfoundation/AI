@@ -468,6 +468,7 @@ benefits while managing the risks.
 - [Agent Trust and Security](agents/trust_and_security.md)
 - [Pipeline Patterns](agents/pipeline_patterns.md)
 - [LLM Evaluation](llm/evaluation.md)
+- [AI Glossary: Autonomous AI Coding](../reference/ai_glossary.md#autonomous-ai-coding)
 
 ## Links
 

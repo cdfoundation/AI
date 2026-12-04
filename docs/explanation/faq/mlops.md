@@ -14,47 +14,50 @@ promote, deploy, and monitor models reliably.
 
 ### What is continuous training, and when is it useful?
 
-Continuous training means retraining a model as new data becomes available or
-its performance changes. It is useful when real-world conditions evolve, such as
-when customer behavior changes. Retraining should happen when there is a clear
-need, not simply because new data exists.
+[Continuous training](../../reference/ai_glossary.md#continuous-training-ct)
+means retraining a model as new data becomes available or its performance
+changes. It is useful when real-world conditions evolve, such as when customer
+behavior changes. Retraining should happen when there is a clear need, not
+simply because new data exists.
 
 ### What does a model registry do?
 
-A model registry keeps track of models and their versions, along with relevant
-information such as evaluation results, training history, and ownership. It
-helps teams identify which model is being tested or deployed and understand
-where it came from.
+A [model registry](../../reference/ai_glossary.md#model-registry) keeps track of
+models and their versions, along with relevant information such as evaluation
+results, training history, and ownership. It helps teams identify which model is
+being tested or deployed and understand where it came from.
 
 ### What is an evaluation gate?
 
-An evaluation gate checks whether a model meets agreed requirements before it
-moves to the next stage. These requirements might include prediction quality,
-safety, latency, or cost. Passing the gate provides evidence that the model is
-ready for further testing or deployment, though it cannot guarantee perfect
-performance.
+An [evaluation gate](../../reference/ai_glossary.md#evaluation-gate) checks
+whether a model meets agreed requirements before it moves to the next stage.
+These requirements might include prediction quality, safety, latency, or cost.
+Passing the gate provides evidence that the model is ready for further testing
+or deployment, though it cannot guarantee perfect performance.
 
 ### How is model promotion different from software release promotion?
 
 Software promotion generally moves the same artifact through environments after
-testing. Model promotion also considers how well the model performs against
-defined evaluation criteria. A model that loads successfully is not necessarily
-a model that produces good results.
+testing. [Model promotion](../../reference/ai_glossary.md#model-promotion) also
+considers how well the model performs against defined evaluation criteria. A
+model that loads successfully is not necessarily a model that produces good
+results.
 
 ### What is data drift?
 
-Data drift occurs when incoming data changes compared with the data used as a
-reference, such as the training data. For example, a model may start receiving
-customer requests about products that did not exist when it was trained. Drift
-can signal a need for investigation, but it does not always mean the model
-performs worse.
+[Data drift](../../reference/ai_glossary.md#data-drift) occurs when incoming
+data changes compared with the data used as a reference, such as the training
+data. For example, a model may start receiving customer requests about products
+that did not exist when it was trained. Drift can signal a need for
+investigation, but it does not always mean the model performs worse.
 
 ### What is model drift?
 
-Model drift is commonly used to describe a decline in a model's performance or
-relevance over time. This can happen when real-world behavior changes and the
-model's predictions become less accurate. Teams can identify it by monitoring
-model outcomes and comparing them with expected results.
+[Model drift](../../reference/ai_glossary.md#model-drift) is commonly used to
+describe a decline in a model's performance or relevance over time. This can
+happen when real-world behavior changes and the model's predictions become less
+accurate. Teams can identify it by monitoring model outcomes and comparing them
+with expected results.
 
 ### What's the difference between data drift and model drift?
 

@@ -14,11 +14,11 @@ CI/CD without exposing sensitive data or granting unnecessary access.
 
 ### What is prompt injection, and why does it matter?
 
-Prompt injection happens when malicious content tries to manipulate an AI system
-into ignoring its intended instructions. In CI/CD, that content could appear in
-a pull request, source file, build log, or issue. If an agent can also access
-sensitive data or execute commands, the impact can go beyond an incorrect
-response.
+[Prompt injection](../../reference/ai_glossary.md#prompt-injection) happens when
+malicious content tries to manipulate an AI system into ignoring its intended
+instructions. In CI/CD, that content could appear in a pull request, source
+file, build log, or issue. If an agent can also access sensitive data or execute
+commands, the impact can go beyond an incorrect response.
 
 ### What is the lethal trifecta in AI security?
 
@@ -49,18 +49,20 @@ checks for sensitive actions.
 
 ### What is an AI SBOM?
 
-An AI software bill of materials (AI SBOM) is an inventory of the components
-that make up an AI system. Depending on its scope, it may include models,
-datasets, frameworks, libraries, and external services. It helps teams
-understand dependencies and assess supply-chain risks, but it does not guarantee
-that a system is safe.
+An
+[AI software bill of materials (AI SBOM)](../../reference/ai_glossary.md#sbom-software-bill-of-materials-for-ai)
+is an inventory of the components that make up an AI system. Depending on its
+scope, it may include models, datasets, frameworks, libraries, and external
+services. It helps teams understand dependencies and assess supply-chain risks,
+but it does not guarantee that a system is safe.
 
 ### Can a system prompt prevent prompt injection?
 
-A system prompt can guide model behavior, but it cannot guarantee that malicious
-content will be ignored. Security should not depend on the model following
-instructions every time. Restrict tool access, validate sensitive actions
-independently, and keep untrusted content from gaining unnecessary privileges.
+A [system prompt](../../reference/ai_glossary.md#system-prompt) can guide model
+behavior, but it cannot guarantee that malicious content will be ignored.
+Security should not depend on the model following instructions every time.
+Restrict tool access, validate sensitive actions independently, and keep
+untrusted content from gaining unnecessary privileges.
 
 ### How should secrets be handled in AI pipelines?
 
